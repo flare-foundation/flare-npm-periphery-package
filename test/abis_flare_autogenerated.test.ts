@@ -17,6 +17,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.FtsoV2Interface).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IAddressBinder).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IAddressUpdatable).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IAddressValidator).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IAddressValidity).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IAddressValidityVerification).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IAgentAlwaysAllowedMinters).toEqual(expect.any(Array));
@@ -50,6 +51,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IDelegationAccount).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IDiamond).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IDiamondCut).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IDiamondGovernance).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IDiamondLoupe).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IDirectMinting).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IDirectMintingSettings).toEqual(expect.any(Array));
@@ -60,6 +62,10 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IEVMTransactionVerification).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IEntityManager).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IExecutorsFacet).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IExtensionGovernance).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IExtensionManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IExternalAddresses).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IExternalNetwork).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFAsset).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFAssetRedeemComposer).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFAssetRedeemerAccount).toEqual(expect.any(Array));
@@ -82,6 +88,13 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IFlareGovernance).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFlareSystemsCalculator).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFlareSystemsManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IFlareTeeManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IFlareTeeManagerAdmin).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IFlareTeeManagerMachines).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IFlareTeeManagerOperations).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IFlareTeeManagerWalletKeys).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IFlareTeeManagerWallets).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IForbiddenAddressList).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFtso).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFtsoFeedDecimals).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IFtsoFeedIdConverter).toEqual(expect.any(Array));
@@ -113,6 +126,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IIFlareGovernance).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IIFlareSystemsCalculator).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IIFlareSystemsManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IIForbiddenAddressList).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IIFtso).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IIFtsoFeedPublisher).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IIFtsoManager).toEqual(expect.any(Array));
@@ -152,15 +166,21 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IIncreaseManager).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IInflationGenesis).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IInstructionFeesFacet).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IInstructions).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IInstructionsFacet).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.ILoanSubaccount).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IMachineEmergencyPause).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IMachineManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IMachinePathManager).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IMasterAccountController).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IMemoInstructionsFacet).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IMintingTagManager).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IMorpho).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IMorphoLoanMarketsFacet).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IMorphoLoanSubaccountRemote).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IOperationFees).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IOwnableWithTimelock).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IOwnerAllowlist).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPChainStakeMirror).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPChainStakeMirrorMultiSigVoting).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPChainStakeMirrorVerifier).toEqual(expect.any(Array));
@@ -175,6 +195,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IPaymentVerification).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPersonalAccount).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPersonalAccountBase).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IPersonalAccountProvider).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPersonalAccountRemote).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPersonalAccountsFacet).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IPollingFtso).toEqual(expect.any(Array));
@@ -197,6 +218,16 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.ISubaccountsFacet).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.ISubmission).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.ITeeAvailabilityCheck).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeeCommonErrors).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeeExtensionStateVerifier).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePayments).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePaymentsBase).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePaymentsConfigVerifier).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePaymentsFeeScheduleManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePaymentsModel).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePaymentsRegistry).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeePaymentsUtxo).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.ITeeRewardOffersManager).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.ITimelockFacet).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.ITypeTemplate).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.ITypeTemplateVerification).toEqual(expect.any(Array));
@@ -206,11 +237,19 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceAbis.IValidatorRegistry).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IValidatorRewardOffersManager).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IVaultsFacet).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IVerification).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IVoterPreRegistry).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IVoterRegistry).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IVoterWhitelister).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IVrf).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IVrfVerifier).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IWNat).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IWNatDelegationFee).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IWalletBackupManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IWalletKeyManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IWalletManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IWalletProjectManager).toEqual(expect.any(Array));
+        expect(flare.interfaceAbis.IWalletProjectPause).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IWeb2Json).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IWeb2JsonVerification).toEqual(expect.any(Array));
         expect(flare.interfaceAbis.IXRPPayment).toEqual(expect.any(Array));
@@ -507,6 +546,7 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("FtsoV2Interface", "flare")).toEqual(flare.interfaceAbis.FtsoV2Interface);
         expect(interfaceToAbi("IAddressBinder", "flare")).toEqual(flare.interfaceAbis.IAddressBinder);
         expect(interfaceToAbi("IAddressUpdatable", "flare")).toEqual(flare.interfaceAbis.IAddressUpdatable);
+        expect(interfaceToAbi("IAddressValidator", "flare")).toEqual(flare.interfaceAbis.IAddressValidator);
         expect(interfaceToAbi("IAddressValidity", "flare")).toEqual(flare.interfaceAbis.IAddressValidity);
         expect(interfaceToAbi("IAddressValidityVerification", "flare")).toEqual(
             flare.interfaceAbis.IAddressValidityVerification
@@ -558,6 +598,7 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("IDelegationAccount", "flare")).toEqual(flare.interfaceAbis.IDelegationAccount);
         expect(interfaceToAbi("IDiamond", "flare")).toEqual(flare.interfaceAbis.IDiamond);
         expect(interfaceToAbi("IDiamondCut", "flare")).toEqual(flare.interfaceAbis.IDiamondCut);
+        expect(interfaceToAbi("IDiamondGovernance", "flare")).toEqual(flare.interfaceAbis.IDiamondGovernance);
         expect(interfaceToAbi("IDiamondLoupe", "flare")).toEqual(flare.interfaceAbis.IDiamondLoupe);
         expect(interfaceToAbi("IDirectMinting", "flare")).toEqual(flare.interfaceAbis.IDirectMinting);
         expect(interfaceToAbi("IDirectMintingSettings", "flare")).toEqual(flare.interfaceAbis.IDirectMintingSettings);
@@ -572,6 +613,10 @@ describe("Testing flare ABIs", () => {
         );
         expect(interfaceToAbi("IEntityManager", "flare")).toEqual(flare.interfaceAbis.IEntityManager);
         expect(interfaceToAbi("IExecutorsFacet", "flare")).toEqual(flare.interfaceAbis.IExecutorsFacet);
+        expect(interfaceToAbi("IExtensionGovernance", "flare")).toEqual(flare.interfaceAbis.IExtensionGovernance);
+        expect(interfaceToAbi("IExtensionManager", "flare")).toEqual(flare.interfaceAbis.IExtensionManager);
+        expect(interfaceToAbi("IExternalAddresses", "flare")).toEqual(flare.interfaceAbis.IExternalAddresses);
+        expect(interfaceToAbi("IExternalNetwork", "flare")).toEqual(flare.interfaceAbis.IExternalNetwork);
         expect(interfaceToAbi("IFAsset", "flare")).toEqual(flare.interfaceAbis.IFAsset);
         expect(interfaceToAbi("IFAssetRedeemComposer", "flare")).toEqual(flare.interfaceAbis.IFAssetRedeemComposer);
         expect(interfaceToAbi("IFAssetRedeemerAccount", "flare")).toEqual(flare.interfaceAbis.IFAssetRedeemerAccount);
@@ -608,6 +653,19 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("IFlareGovernance", "flare")).toEqual(flare.interfaceAbis.IFlareGovernance);
         expect(interfaceToAbi("IFlareSystemsCalculator", "flare")).toEqual(flare.interfaceAbis.IFlareSystemsCalculator);
         expect(interfaceToAbi("IFlareSystemsManager", "flare")).toEqual(flare.interfaceAbis.IFlareSystemsManager);
+        expect(interfaceToAbi("IFlareTeeManager", "flare")).toEqual(flare.interfaceAbis.IFlareTeeManager);
+        expect(interfaceToAbi("IFlareTeeManagerAdmin", "flare")).toEqual(flare.interfaceAbis.IFlareTeeManagerAdmin);
+        expect(interfaceToAbi("IFlareTeeManagerMachines", "flare")).toEqual(
+            flare.interfaceAbis.IFlareTeeManagerMachines
+        );
+        expect(interfaceToAbi("IFlareTeeManagerOperations", "flare")).toEqual(
+            flare.interfaceAbis.IFlareTeeManagerOperations
+        );
+        expect(interfaceToAbi("IFlareTeeManagerWalletKeys", "flare")).toEqual(
+            flare.interfaceAbis.IFlareTeeManagerWalletKeys
+        );
+        expect(interfaceToAbi("IFlareTeeManagerWallets", "flare")).toEqual(flare.interfaceAbis.IFlareTeeManagerWallets);
+        expect(interfaceToAbi("IForbiddenAddressList", "flare")).toEqual(flare.interfaceAbis.IForbiddenAddressList);
         expect(interfaceToAbi("IFtso", "flare")).toEqual(flare.interfaceAbis.IFtso);
         expect(interfaceToAbi("IFtsoFeedDecimals", "flare")).toEqual(flare.interfaceAbis.IFtsoFeedDecimals);
         expect(interfaceToAbi("IFtsoFeedIdConverter", "flare")).toEqual(flare.interfaceAbis.IFtsoFeedIdConverter);
@@ -649,6 +707,7 @@ describe("Testing flare ABIs", () => {
             flare.interfaceAbis.IIFlareSystemsCalculator
         );
         expect(interfaceToAbi("IIFlareSystemsManager", "flare")).toEqual(flare.interfaceAbis.IIFlareSystemsManager);
+        expect(interfaceToAbi("IIForbiddenAddressList", "flare")).toEqual(flare.interfaceAbis.IIForbiddenAddressList);
         expect(interfaceToAbi("IIFtso", "flare")).toEqual(flare.interfaceAbis.IIFtso);
         expect(interfaceToAbi("IIFtsoFeedPublisher", "flare")).toEqual(flare.interfaceAbis.IIFtsoFeedPublisher);
         expect(interfaceToAbi("IIFtsoManager", "flare")).toEqual(flare.interfaceAbis.IIFtsoManager);
@@ -706,8 +765,12 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("IIncreaseManager", "flare")).toEqual(flare.interfaceAbis.IIncreaseManager);
         expect(interfaceToAbi("IInflationGenesis", "flare")).toEqual(flare.interfaceAbis.IInflationGenesis);
         expect(interfaceToAbi("IInstructionFeesFacet", "flare")).toEqual(flare.interfaceAbis.IInstructionFeesFacet);
+        expect(interfaceToAbi("IInstructions", "flare")).toEqual(flare.interfaceAbis.IInstructions);
         expect(interfaceToAbi("IInstructionsFacet", "flare")).toEqual(flare.interfaceAbis.IInstructionsFacet);
         expect(interfaceToAbi("ILoanSubaccount", "flare")).toEqual(flare.interfaceAbis.ILoanSubaccount);
+        expect(interfaceToAbi("IMachineEmergencyPause", "flare")).toEqual(flare.interfaceAbis.IMachineEmergencyPause);
+        expect(interfaceToAbi("IMachineManager", "flare")).toEqual(flare.interfaceAbis.IMachineManager);
+        expect(interfaceToAbi("IMachinePathManager", "flare")).toEqual(flare.interfaceAbis.IMachinePathManager);
         expect(interfaceToAbi("IMasterAccountController", "flare")).toEqual(
             flare.interfaceAbis.IMasterAccountController
         );
@@ -718,7 +781,9 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("IMorphoLoanSubaccountRemote", "flare")).toEqual(
             flare.interfaceAbis.IMorphoLoanSubaccountRemote
         );
+        expect(interfaceToAbi("IOperationFees", "flare")).toEqual(flare.interfaceAbis.IOperationFees);
         expect(interfaceToAbi("IOwnableWithTimelock", "flare")).toEqual(flare.interfaceAbis.IOwnableWithTimelock);
+        expect(interfaceToAbi("IOwnerAllowlist", "flare")).toEqual(flare.interfaceAbis.IOwnerAllowlist);
         expect(interfaceToAbi("IPChainStakeMirror", "flare")).toEqual(flare.interfaceAbis.IPChainStakeMirror);
         expect(interfaceToAbi("IPChainStakeMirrorMultiSigVoting", "flare")).toEqual(
             flare.interfaceAbis.IPChainStakeMirrorMultiSigVoting
@@ -741,6 +806,9 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("IPaymentVerification", "flare")).toEqual(flare.interfaceAbis.IPaymentVerification);
         expect(interfaceToAbi("IPersonalAccount", "flare")).toEqual(flare.interfaceAbis.IPersonalAccount);
         expect(interfaceToAbi("IPersonalAccountBase", "flare")).toEqual(flare.interfaceAbis.IPersonalAccountBase);
+        expect(interfaceToAbi("IPersonalAccountProvider", "flare")).toEqual(
+            flare.interfaceAbis.IPersonalAccountProvider
+        );
         expect(interfaceToAbi("IPersonalAccountRemote", "flare")).toEqual(flare.interfaceAbis.IPersonalAccountRemote);
         expect(interfaceToAbi("IPersonalAccountsFacet", "flare")).toEqual(flare.interfaceAbis.IPersonalAccountsFacet);
         expect(interfaceToAbi("IPollingFtso", "flare")).toEqual(flare.interfaceAbis.IPollingFtso);
@@ -769,6 +837,22 @@ describe("Testing flare ABIs", () => {
         expect(interfaceToAbi("ISubaccountsFacet", "flare")).toEqual(flare.interfaceAbis.ISubaccountsFacet);
         expect(interfaceToAbi("ISubmission", "flare")).toEqual(flare.interfaceAbis.ISubmission);
         expect(interfaceToAbi("ITeeAvailabilityCheck", "flare")).toEqual(flare.interfaceAbis.ITeeAvailabilityCheck);
+        expect(interfaceToAbi("ITeeCommonErrors", "flare")).toEqual(flare.interfaceAbis.ITeeCommonErrors);
+        expect(interfaceToAbi("ITeeExtensionStateVerifier", "flare")).toEqual(
+            flare.interfaceAbis.ITeeExtensionStateVerifier
+        );
+        expect(interfaceToAbi("ITeePayments", "flare")).toEqual(flare.interfaceAbis.ITeePayments);
+        expect(interfaceToAbi("ITeePaymentsBase", "flare")).toEqual(flare.interfaceAbis.ITeePaymentsBase);
+        expect(interfaceToAbi("ITeePaymentsConfigVerifier", "flare")).toEqual(
+            flare.interfaceAbis.ITeePaymentsConfigVerifier
+        );
+        expect(interfaceToAbi("ITeePaymentsFeeScheduleManager", "flare")).toEqual(
+            flare.interfaceAbis.ITeePaymentsFeeScheduleManager
+        );
+        expect(interfaceToAbi("ITeePaymentsModel", "flare")).toEqual(flare.interfaceAbis.ITeePaymentsModel);
+        expect(interfaceToAbi("ITeePaymentsRegistry", "flare")).toEqual(flare.interfaceAbis.ITeePaymentsRegistry);
+        expect(interfaceToAbi("ITeePaymentsUtxo", "flare")).toEqual(flare.interfaceAbis.ITeePaymentsUtxo);
+        expect(interfaceToAbi("ITeeRewardOffersManager", "flare")).toEqual(flare.interfaceAbis.ITeeRewardOffersManager);
         expect(interfaceToAbi("ITimelockFacet", "flare")).toEqual(flare.interfaceAbis.ITimelockFacet);
         expect(interfaceToAbi("ITypeTemplate", "flare")).toEqual(flare.interfaceAbis.ITypeTemplate);
         expect(interfaceToAbi("ITypeTemplateVerification", "flare")).toEqual(
@@ -782,11 +866,19 @@ describe("Testing flare ABIs", () => {
             flare.interfaceAbis.IValidatorRewardOffersManager
         );
         expect(interfaceToAbi("IVaultsFacet", "flare")).toEqual(flare.interfaceAbis.IVaultsFacet);
+        expect(interfaceToAbi("IVerification", "flare")).toEqual(flare.interfaceAbis.IVerification);
         expect(interfaceToAbi("IVoterPreRegistry", "flare")).toEqual(flare.interfaceAbis.IVoterPreRegistry);
         expect(interfaceToAbi("IVoterRegistry", "flare")).toEqual(flare.interfaceAbis.IVoterRegistry);
         expect(interfaceToAbi("IVoterWhitelister", "flare")).toEqual(flare.interfaceAbis.IVoterWhitelister);
+        expect(interfaceToAbi("IVrf", "flare")).toEqual(flare.interfaceAbis.IVrf);
+        expect(interfaceToAbi("IVrfVerifier", "flare")).toEqual(flare.interfaceAbis.IVrfVerifier);
         expect(interfaceToAbi("IWNat", "flare")).toEqual(flare.interfaceAbis.IWNat);
         expect(interfaceToAbi("IWNatDelegationFee", "flare")).toEqual(flare.interfaceAbis.IWNatDelegationFee);
+        expect(interfaceToAbi("IWalletBackupManager", "flare")).toEqual(flare.interfaceAbis.IWalletBackupManager);
+        expect(interfaceToAbi("IWalletKeyManager", "flare")).toEqual(flare.interfaceAbis.IWalletKeyManager);
+        expect(interfaceToAbi("IWalletManager", "flare")).toEqual(flare.interfaceAbis.IWalletManager);
+        expect(interfaceToAbi("IWalletProjectManager", "flare")).toEqual(flare.interfaceAbis.IWalletProjectManager);
+        expect(interfaceToAbi("IWalletProjectPause", "flare")).toEqual(flare.interfaceAbis.IWalletProjectPause);
         expect(interfaceToAbi("IWeb2Json", "flare")).toEqual(flare.interfaceAbis.IWeb2Json);
         expect(interfaceToAbi("IWeb2JsonVerification", "flare")).toEqual(flare.interfaceAbis.IWeb2JsonVerification);
         expect(interfaceToAbi("IXRPPayment", "flare")).toEqual(flare.interfaceAbis.IXRPPayment);
@@ -819,6 +911,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("FtsoV2Interface")).toEqual(flare.interfaceAbis.FtsoV2Interface);
         expect(flare.interfaceToAbi("IAddressBinder")).toEqual(flare.interfaceAbis.IAddressBinder);
         expect(flare.interfaceToAbi("IAddressUpdatable")).toEqual(flare.interfaceAbis.IAddressUpdatable);
+        expect(flare.interfaceToAbi("IAddressValidator")).toEqual(flare.interfaceAbis.IAddressValidator);
         expect(flare.interfaceToAbi("IAddressValidity")).toEqual(flare.interfaceAbis.IAddressValidity);
         expect(flare.interfaceToAbi("IAddressValidityVerification")).toEqual(
             flare.interfaceAbis.IAddressValidityVerification
@@ -866,6 +959,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("IDelegationAccount")).toEqual(flare.interfaceAbis.IDelegationAccount);
         expect(flare.interfaceToAbi("IDiamond")).toEqual(flare.interfaceAbis.IDiamond);
         expect(flare.interfaceToAbi("IDiamondCut")).toEqual(flare.interfaceAbis.IDiamondCut);
+        expect(flare.interfaceToAbi("IDiamondGovernance")).toEqual(flare.interfaceAbis.IDiamondGovernance);
         expect(flare.interfaceToAbi("IDiamondLoupe")).toEqual(flare.interfaceAbis.IDiamondLoupe);
         expect(flare.interfaceToAbi("IDirectMinting")).toEqual(flare.interfaceAbis.IDirectMinting);
         expect(flare.interfaceToAbi("IDirectMintingSettings")).toEqual(flare.interfaceAbis.IDirectMintingSettings);
@@ -880,6 +974,10 @@ describe("Testing flare ABIs", () => {
         );
         expect(flare.interfaceToAbi("IEntityManager")).toEqual(flare.interfaceAbis.IEntityManager);
         expect(flare.interfaceToAbi("IExecutorsFacet")).toEqual(flare.interfaceAbis.IExecutorsFacet);
+        expect(flare.interfaceToAbi("IExtensionGovernance")).toEqual(flare.interfaceAbis.IExtensionGovernance);
+        expect(flare.interfaceToAbi("IExtensionManager")).toEqual(flare.interfaceAbis.IExtensionManager);
+        expect(flare.interfaceToAbi("IExternalAddresses")).toEqual(flare.interfaceAbis.IExternalAddresses);
+        expect(flare.interfaceToAbi("IExternalNetwork")).toEqual(flare.interfaceAbis.IExternalNetwork);
         expect(flare.interfaceToAbi("IFAsset")).toEqual(flare.interfaceAbis.IFAsset);
         expect(flare.interfaceToAbi("IFAssetRedeemComposer")).toEqual(flare.interfaceAbis.IFAssetRedeemComposer);
         expect(flare.interfaceToAbi("IFAssetRedeemerAccount")).toEqual(flare.interfaceAbis.IFAssetRedeemerAccount);
@@ -914,6 +1012,17 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("IFlareGovernance")).toEqual(flare.interfaceAbis.IFlareGovernance);
         expect(flare.interfaceToAbi("IFlareSystemsCalculator")).toEqual(flare.interfaceAbis.IFlareSystemsCalculator);
         expect(flare.interfaceToAbi("IFlareSystemsManager")).toEqual(flare.interfaceAbis.IFlareSystemsManager);
+        expect(flare.interfaceToAbi("IFlareTeeManager")).toEqual(flare.interfaceAbis.IFlareTeeManager);
+        expect(flare.interfaceToAbi("IFlareTeeManagerAdmin")).toEqual(flare.interfaceAbis.IFlareTeeManagerAdmin);
+        expect(flare.interfaceToAbi("IFlareTeeManagerMachines")).toEqual(flare.interfaceAbis.IFlareTeeManagerMachines);
+        expect(flare.interfaceToAbi("IFlareTeeManagerOperations")).toEqual(
+            flare.interfaceAbis.IFlareTeeManagerOperations
+        );
+        expect(flare.interfaceToAbi("IFlareTeeManagerWalletKeys")).toEqual(
+            flare.interfaceAbis.IFlareTeeManagerWalletKeys
+        );
+        expect(flare.interfaceToAbi("IFlareTeeManagerWallets")).toEqual(flare.interfaceAbis.IFlareTeeManagerWallets);
+        expect(flare.interfaceToAbi("IForbiddenAddressList")).toEqual(flare.interfaceAbis.IForbiddenAddressList);
         expect(flare.interfaceToAbi("IFtso")).toEqual(flare.interfaceAbis.IFtso);
         expect(flare.interfaceToAbi("IFtsoFeedDecimals")).toEqual(flare.interfaceAbis.IFtsoFeedDecimals);
         expect(flare.interfaceToAbi("IFtsoFeedIdConverter")).toEqual(flare.interfaceAbis.IFtsoFeedIdConverter);
@@ -951,6 +1060,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("IIFlareGovernance")).toEqual(flare.interfaceAbis.IIFlareGovernance);
         expect(flare.interfaceToAbi("IIFlareSystemsCalculator")).toEqual(flare.interfaceAbis.IIFlareSystemsCalculator);
         expect(flare.interfaceToAbi("IIFlareSystemsManager")).toEqual(flare.interfaceAbis.IIFlareSystemsManager);
+        expect(flare.interfaceToAbi("IIForbiddenAddressList")).toEqual(flare.interfaceAbis.IIForbiddenAddressList);
         expect(flare.interfaceToAbi("IIFtso")).toEqual(flare.interfaceAbis.IIFtso);
         expect(flare.interfaceToAbi("IIFtsoFeedPublisher")).toEqual(flare.interfaceAbis.IIFtsoFeedPublisher);
         expect(flare.interfaceToAbi("IIFtsoManager")).toEqual(flare.interfaceAbis.IIFtsoManager);
@@ -1004,8 +1114,12 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("IIncreaseManager")).toEqual(flare.interfaceAbis.IIncreaseManager);
         expect(flare.interfaceToAbi("IInflationGenesis")).toEqual(flare.interfaceAbis.IInflationGenesis);
         expect(flare.interfaceToAbi("IInstructionFeesFacet")).toEqual(flare.interfaceAbis.IInstructionFeesFacet);
+        expect(flare.interfaceToAbi("IInstructions")).toEqual(flare.interfaceAbis.IInstructions);
         expect(flare.interfaceToAbi("IInstructionsFacet")).toEqual(flare.interfaceAbis.IInstructionsFacet);
         expect(flare.interfaceToAbi("ILoanSubaccount")).toEqual(flare.interfaceAbis.ILoanSubaccount);
+        expect(flare.interfaceToAbi("IMachineEmergencyPause")).toEqual(flare.interfaceAbis.IMachineEmergencyPause);
+        expect(flare.interfaceToAbi("IMachineManager")).toEqual(flare.interfaceAbis.IMachineManager);
+        expect(flare.interfaceToAbi("IMachinePathManager")).toEqual(flare.interfaceAbis.IMachinePathManager);
         expect(flare.interfaceToAbi("IMasterAccountController")).toEqual(flare.interfaceAbis.IMasterAccountController);
         expect(flare.interfaceToAbi("IMemoInstructionsFacet")).toEqual(flare.interfaceAbis.IMemoInstructionsFacet);
         expect(flare.interfaceToAbi("IMintingTagManager")).toEqual(flare.interfaceAbis.IMintingTagManager);
@@ -1014,7 +1128,9 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("IMorphoLoanSubaccountRemote")).toEqual(
             flare.interfaceAbis.IMorphoLoanSubaccountRemote
         );
+        expect(flare.interfaceToAbi("IOperationFees")).toEqual(flare.interfaceAbis.IOperationFees);
         expect(flare.interfaceToAbi("IOwnableWithTimelock")).toEqual(flare.interfaceAbis.IOwnableWithTimelock);
+        expect(flare.interfaceToAbi("IOwnerAllowlist")).toEqual(flare.interfaceAbis.IOwnerAllowlist);
         expect(flare.interfaceToAbi("IPChainStakeMirror")).toEqual(flare.interfaceAbis.IPChainStakeMirror);
         expect(flare.interfaceToAbi("IPChainStakeMirrorMultiSigVoting")).toEqual(
             flare.interfaceAbis.IPChainStakeMirrorMultiSigVoting
@@ -1037,6 +1153,7 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("IPaymentVerification")).toEqual(flare.interfaceAbis.IPaymentVerification);
         expect(flare.interfaceToAbi("IPersonalAccount")).toEqual(flare.interfaceAbis.IPersonalAccount);
         expect(flare.interfaceToAbi("IPersonalAccountBase")).toEqual(flare.interfaceAbis.IPersonalAccountBase);
+        expect(flare.interfaceToAbi("IPersonalAccountProvider")).toEqual(flare.interfaceAbis.IPersonalAccountProvider);
         expect(flare.interfaceToAbi("IPersonalAccountRemote")).toEqual(flare.interfaceAbis.IPersonalAccountRemote);
         expect(flare.interfaceToAbi("IPersonalAccountsFacet")).toEqual(flare.interfaceAbis.IPersonalAccountsFacet);
         expect(flare.interfaceToAbi("IPollingFtso")).toEqual(flare.interfaceAbis.IPollingFtso);
@@ -1063,6 +1180,22 @@ describe("Testing flare ABIs", () => {
         expect(flare.interfaceToAbi("ISubaccountsFacet")).toEqual(flare.interfaceAbis.ISubaccountsFacet);
         expect(flare.interfaceToAbi("ISubmission")).toEqual(flare.interfaceAbis.ISubmission);
         expect(flare.interfaceToAbi("ITeeAvailabilityCheck")).toEqual(flare.interfaceAbis.ITeeAvailabilityCheck);
+        expect(flare.interfaceToAbi("ITeeCommonErrors")).toEqual(flare.interfaceAbis.ITeeCommonErrors);
+        expect(flare.interfaceToAbi("ITeeExtensionStateVerifier")).toEqual(
+            flare.interfaceAbis.ITeeExtensionStateVerifier
+        );
+        expect(flare.interfaceToAbi("ITeePayments")).toEqual(flare.interfaceAbis.ITeePayments);
+        expect(flare.interfaceToAbi("ITeePaymentsBase")).toEqual(flare.interfaceAbis.ITeePaymentsBase);
+        expect(flare.interfaceToAbi("ITeePaymentsConfigVerifier")).toEqual(
+            flare.interfaceAbis.ITeePaymentsConfigVerifier
+        );
+        expect(flare.interfaceToAbi("ITeePaymentsFeeScheduleManager")).toEqual(
+            flare.interfaceAbis.ITeePaymentsFeeScheduleManager
+        );
+        expect(flare.interfaceToAbi("ITeePaymentsModel")).toEqual(flare.interfaceAbis.ITeePaymentsModel);
+        expect(flare.interfaceToAbi("ITeePaymentsRegistry")).toEqual(flare.interfaceAbis.ITeePaymentsRegistry);
+        expect(flare.interfaceToAbi("ITeePaymentsUtxo")).toEqual(flare.interfaceAbis.ITeePaymentsUtxo);
+        expect(flare.interfaceToAbi("ITeeRewardOffersManager")).toEqual(flare.interfaceAbis.ITeeRewardOffersManager);
         expect(flare.interfaceToAbi("ITimelockFacet")).toEqual(flare.interfaceAbis.ITimelockFacet);
         expect(flare.interfaceToAbi("ITypeTemplate")).toEqual(flare.interfaceAbis.ITypeTemplate);
         expect(flare.interfaceToAbi("ITypeTemplateVerification")).toEqual(
@@ -1076,11 +1209,19 @@ describe("Testing flare ABIs", () => {
             flare.interfaceAbis.IValidatorRewardOffersManager
         );
         expect(flare.interfaceToAbi("IVaultsFacet")).toEqual(flare.interfaceAbis.IVaultsFacet);
+        expect(flare.interfaceToAbi("IVerification")).toEqual(flare.interfaceAbis.IVerification);
         expect(flare.interfaceToAbi("IVoterPreRegistry")).toEqual(flare.interfaceAbis.IVoterPreRegistry);
         expect(flare.interfaceToAbi("IVoterRegistry")).toEqual(flare.interfaceAbis.IVoterRegistry);
         expect(flare.interfaceToAbi("IVoterWhitelister")).toEqual(flare.interfaceAbis.IVoterWhitelister);
+        expect(flare.interfaceToAbi("IVrf")).toEqual(flare.interfaceAbis.IVrf);
+        expect(flare.interfaceToAbi("IVrfVerifier")).toEqual(flare.interfaceAbis.IVrfVerifier);
         expect(flare.interfaceToAbi("IWNat")).toEqual(flare.interfaceAbis.IWNat);
         expect(flare.interfaceToAbi("IWNatDelegationFee")).toEqual(flare.interfaceAbis.IWNatDelegationFee);
+        expect(flare.interfaceToAbi("IWalletBackupManager")).toEqual(flare.interfaceAbis.IWalletBackupManager);
+        expect(flare.interfaceToAbi("IWalletKeyManager")).toEqual(flare.interfaceAbis.IWalletKeyManager);
+        expect(flare.interfaceToAbi("IWalletManager")).toEqual(flare.interfaceAbis.IWalletManager);
+        expect(flare.interfaceToAbi("IWalletProjectManager")).toEqual(flare.interfaceAbis.IWalletProjectManager);
+        expect(flare.interfaceToAbi("IWalletProjectPause")).toEqual(flare.interfaceAbis.IWalletProjectPause);
         expect(flare.interfaceToAbi("IWeb2Json")).toEqual(flare.interfaceAbis.IWeb2Json);
         expect(flare.interfaceToAbi("IWeb2JsonVerification")).toEqual(flare.interfaceAbis.IWeb2JsonVerification);
         expect(flare.interfaceToAbi("IXRPPayment")).toEqual(flare.interfaceAbis.IXRPPayment);

@@ -10,6 +10,7 @@ import EmergencyPause from "./artifacts/contracts/data/EmergencyPause.sol/Emerge
 import FtsoV2Interface from "./artifacts/contracts/FtsoV2Interface.sol/FtsoV2Interface.json";
 import IAddressBinder from "./artifacts/contracts/IAddressBinder.sol/IAddressBinder.json";
 import IAddressUpdatable from "./artifacts/contracts/IAddressUpdatable.sol/IAddressUpdatable.json";
+import IAddressValidator from "./artifacts/contracts/IAddressValidator.sol/IAddressValidator.json";
 import IAddressValidity from "./artifacts/contracts/IAddressValidity.sol/IAddressValidity.json";
 import IAddressValidityVerification from "./artifacts/contracts/IAddressValidityVerification.sol/IAddressValidityVerification.json";
 import IAgentAlwaysAllowedMinters from "./artifacts/contracts/IAgentAlwaysAllowedMinters.sol/IAgentAlwaysAllowedMinters.json";
@@ -43,6 +44,7 @@ import ICoreVaultManager from "./artifacts/contracts/ICoreVaultManager.sol/ICore
 import IDelegationAccount from "./artifacts/contracts/IDelegationAccount.sol/IDelegationAccount.json";
 import IDiamond from "./artifacts/contracts/diamond/interfaces/IDiamond.sol/IDiamond.json";
 import IDiamondCut from "./artifacts/contracts/diamond/interfaces/IDiamondCut.sol/IDiamondCut.json";
+import IDiamondGovernance from "./artifacts/contracts/IDiamondGovernance.sol/IDiamondGovernance.json";
 import IDiamondLoupe from "./artifacts/contracts/diamond/interfaces/IDiamondLoupe.sol/IDiamondLoupe.json";
 import IDirectMinting from "./artifacts/contracts/IDirectMinting.sol/IDirectMinting.json";
 import IDirectMintingSettings from "./artifacts/contracts/IDirectMintingSettings.sol/IDirectMintingSettings.json";
@@ -53,6 +55,10 @@ import IEVMTransaction from "./artifacts/contracts/IEVMTransaction.sol/IEVMTrans
 import IEVMTransactionVerification from "./artifacts/contracts/IEVMTransactionVerification.sol/IEVMTransactionVerification.json";
 import IEntityManager from "./artifacts/contracts/IEntityManager.sol/IEntityManager.json";
 import IExecutorsFacet from "./artifacts/contracts/IExecutorsFacet.sol/IExecutorsFacet.json";
+import IExtensionGovernance from "./artifacts/contracts/IExtensionGovernance.sol/IExtensionGovernance.json";
+import IExtensionManager from "./artifacts/contracts/IExtensionManager.sol/IExtensionManager.json";
+import IExternalAddresses from "./artifacts/contracts/IExternalAddresses.sol/IExternalAddresses.json";
+import IExternalNetwork from "./artifacts/contracts/IExternalNetwork.sol/IExternalNetwork.json";
 import IFAsset from "./artifacts/contracts/IFAsset.sol/IFAsset.json";
 import IFAssetRedeemComposer from "./artifacts/contracts/IFAssetRedeemComposer.sol/IFAssetRedeemComposer.json";
 import IFAssetRedeemerAccount from "./artifacts/contracts/IFAssetRedeemerAccount.sol/IFAssetRedeemerAccount.json";
@@ -75,6 +81,13 @@ import IFlareDaemonize from "./artifacts/contracts/genesis/interfaces/IFlareDaem
 import IFlareGovernance from "./artifacts/contracts/IFlareGovernance.sol/IFlareGovernance.json";
 import IFlareSystemsCalculator from "./artifacts/contracts/IFlareSystemsCalculator.sol/IFlareSystemsCalculator.json";
 import IFlareSystemsManager from "./artifacts/contracts/IFlareSystemsManager.sol/IFlareSystemsManager.json";
+import IFlareTeeManager from "./artifacts/contracts/IFlareTeeManager.sol/IFlareTeeManager.json";
+import IFlareTeeManagerAdmin from "./artifacts/contracts/IFlareTeeManagerAdmin.sol/IFlareTeeManagerAdmin.json";
+import IFlareTeeManagerMachines from "./artifacts/contracts/IFlareTeeManagerMachines.sol/IFlareTeeManagerMachines.json";
+import IFlareTeeManagerOperations from "./artifacts/contracts/IFlareTeeManagerOperations.sol/IFlareTeeManagerOperations.json";
+import IFlareTeeManagerWalletKeys from "./artifacts/contracts/IFlareTeeManagerWalletKeys.sol/IFlareTeeManagerWalletKeys.json";
+import IFlareTeeManagerWallets from "./artifacts/contracts/IFlareTeeManagerWallets.sol/IFlareTeeManagerWallets.json";
+import IForbiddenAddressList from "./artifacts/contracts/IForbiddenAddressList.sol/IForbiddenAddressList.json";
 import IFtso from "./artifacts/contracts/IFtso.sol/IFtso.json";
 import IFtsoFeedDecimals from "./artifacts/contracts/IFtsoFeedDecimals.sol/IFtsoFeedDecimals.json";
 import IFtsoFeedIdConverter from "./artifacts/contracts/IFtsoFeedIdConverter.sol/IFtsoFeedIdConverter.json";
@@ -106,6 +119,7 @@ import IIFlareAssetRegistryProvider from "./artifacts/contracts/assetRegistry/in
 import IIFlareGovernance from "./artifacts/contracts/governance/interfaces/IIFlareGovernance.sol/IIFlareGovernance.json";
 import IIFlareSystemsCalculator from "./artifacts/contracts/protocol/interfaces/IIFlareSystemsCalculator.sol/IIFlareSystemsCalculator.json";
 import IIFlareSystemsManager from "./artifacts/contracts/protocol/interfaces/IIFlareSystemsManager.sol/IIFlareSystemsManager.json";
+import IIForbiddenAddressList from "./artifacts/contracts/compliance/interfaces/IIForbiddenAddressList.sol/IIForbiddenAddressList.json";
 import IIFtso from "./artifacts/contracts/ftso/interfaces/IIFtso.sol/IIFtso.json";
 import IIFtsoFeedPublisher from "./artifacts/contracts/ftso/interfaces/IIFtsoFeedPublisher.sol/IIFtsoFeedPublisher.json";
 import IIFtsoManager from "./artifacts/contracts/ftso/interfaces/IIFtsoManager.sol/IIFtsoManager.json";
@@ -145,15 +159,21 @@ import IIVoterWhitelister from "./artifacts/contracts/utils/interfaces/IIVoterWh
 import IIncreaseManager from "./artifacts/contracts/IIncreaseManager.sol/IIncreaseManager.json";
 import IInflationGenesis from "./artifacts/contracts/genesis/interfaces/IInflationGenesis.sol/IInflationGenesis.json";
 import IInstructionFeesFacet from "./artifacts/contracts/IInstructionFeesFacet.sol/IInstructionFeesFacet.json";
+import IInstructions from "./artifacts/contracts/IInstructions.sol/IInstructions.json";
 import IInstructionsFacet from "./artifacts/contracts/IInstructionsFacet.sol/IInstructionsFacet.json";
 import ILoanSubaccount from "./artifacts/contracts/ILoanSubaccount.sol/ILoanSubaccount.json";
+import IMachineEmergencyPause from "./artifacts/contracts/IMachineEmergencyPause.sol/IMachineEmergencyPause.json";
+import IMachineManager from "./artifacts/contracts/IMachineManager.sol/IMachineManager.json";
+import IMachinePathManager from "./artifacts/contracts/IMachinePathManager.sol/IMachinePathManager.json";
 import IMasterAccountController from "./artifacts/contracts/IMasterAccountController.sol/IMasterAccountController.json";
 import IMemoInstructionsFacet from "./artifacts/contracts/IMemoInstructionsFacet.sol/IMemoInstructionsFacet.json";
 import IMintingTagManager from "./artifacts/contracts/IMintingTagManager.sol/IMintingTagManager.json";
 import IMorpho from "./artifacts/contracts/smartAccounts/interfaces/IMorpho.sol/IMorpho.json";
 import IMorphoLoanMarketsFacet from "./artifacts/contracts/IMorphoLoanMarketsFacet.sol/IMorphoLoanMarketsFacet.json";
 import IMorphoLoanSubaccountRemote from "./artifacts/contracts/IMorphoLoanSubaccountRemote.sol/IMorphoLoanSubaccountRemote.json";
+import IOperationFees from "./artifacts/contracts/IOperationFees.sol/IOperationFees.json";
 import IOwnableWithTimelock from "./artifacts/contracts/IOwnableWithTimelock.sol/IOwnableWithTimelock.json";
+import IOwnerAllowlist from "./artifacts/contracts/IOwnerAllowlist.sol/IOwnerAllowlist.json";
 import IPChainStakeMirror from "./artifacts/contracts/IPChainStakeMirror.sol/IPChainStakeMirror.json";
 import IPChainStakeMirrorMultiSigVoting from "./artifacts/contracts/IPChainStakeMirrorMultiSigVoting.sol/IPChainStakeMirrorMultiSigVoting.json";
 import IPChainStakeMirrorVerifier from "./artifacts/contracts/IPChainStakeMirrorVerifier.sol/IPChainStakeMirrorVerifier.json";
@@ -168,6 +188,7 @@ import IPaymentProofsFacet from "./artifacts/contracts/IPaymentProofsFacet.sol/I
 import IPaymentVerification from "./artifacts/contracts/IPaymentVerification.sol/IPaymentVerification.json";
 import IPersonalAccount from "./artifacts/contracts/IPersonalAccount.sol/IPersonalAccount.json";
 import IPersonalAccountBase from "./artifacts/contracts/IPersonalAccountBase.sol/IPersonalAccountBase.json";
+import IPersonalAccountProvider from "./artifacts/contracts/IPersonalAccountProvider.sol/IPersonalAccountProvider.json";
 import IPersonalAccountRemote from "./artifacts/contracts/IPersonalAccountRemote.sol/IPersonalAccountRemote.json";
 import IPersonalAccountsFacet from "./artifacts/contracts/IPersonalAccountsFacet.sol/IPersonalAccountsFacet.json";
 import IPollingFtso from "./artifacts/contracts/IPollingFtso.sol/IPollingFtso.json";
@@ -190,6 +211,16 @@ import ISubaccount from "./artifacts/contracts/ISubaccount.sol/ISubaccount.json"
 import ISubaccountsFacet from "./artifacts/contracts/ISubaccountsFacet.sol/ISubaccountsFacet.json";
 import ISubmission from "./artifacts/contracts/ISubmission.sol/ISubmission.json";
 import ITeeAvailabilityCheck from "./artifacts/contracts/ITeeAvailabilityCheck.sol/ITeeAvailabilityCheck.json";
+import ITeeCommonErrors from "./artifacts/contracts/ITeeCommonErrors.sol/ITeeCommonErrors.json";
+import ITeeExtensionStateVerifier from "./artifacts/contracts/ITeeExtensionStateVerifier.sol/ITeeExtensionStateVerifier.json";
+import ITeePayments from "./artifacts/contracts/ITeePayments.sol/ITeePayments.json";
+import ITeePaymentsBase from "./artifacts/contracts/ITeePaymentsBase.sol/ITeePaymentsBase.json";
+import ITeePaymentsConfigVerifier from "./artifacts/contracts/ITeePaymentsConfigVerifier.sol/ITeePaymentsConfigVerifier.json";
+import ITeePaymentsFeeScheduleManager from "./artifacts/contracts/ITeePaymentsFeeScheduleManager.sol/ITeePaymentsFeeScheduleManager.json";
+import ITeePaymentsModel from "./artifacts/contracts/ITeePaymentsModel.sol/ITeePaymentsModel.json";
+import ITeePaymentsRegistry from "./artifacts/contracts/ITeePaymentsRegistry.sol/ITeePaymentsRegistry.json";
+import ITeePaymentsUtxo from "./artifacts/contracts/ITeePaymentsUtxo.sol/ITeePaymentsUtxo.json";
+import ITeeRewardOffersManager from "./artifacts/contracts/ITeeRewardOffersManager.sol/ITeeRewardOffersManager.json";
 import ITimelockFacet from "./artifacts/contracts/ITimelockFacet.sol/ITimelockFacet.json";
 import ITypeTemplate from "./artifacts/contracts/fdc/interfaces/ITypeTemplate.sol/ITypeTemplate.json";
 import ITypeTemplateVerification from "./artifacts/contracts/fdc/interfaces/ITypeTemplateVerification.sol/ITypeTemplateVerification.json";
@@ -199,11 +230,19 @@ import IVPToken from "./artifacts/contracts/IVPToken.sol/IVPToken.json";
 import IValidatorRegistry from "./artifacts/contracts/IValidatorRegistry.sol/IValidatorRegistry.json";
 import IValidatorRewardOffersManager from "./artifacts/contracts/IValidatorRewardOffersManager.sol/IValidatorRewardOffersManager.json";
 import IVaultsFacet from "./artifacts/contracts/IVaultsFacet.sol/IVaultsFacet.json";
+import IVerification from "./artifacts/contracts/IVerification.sol/IVerification.json";
 import IVoterPreRegistry from "./artifacts/contracts/IVoterPreRegistry.sol/IVoterPreRegistry.json";
 import IVoterRegistry from "./artifacts/contracts/IVoterRegistry.sol/IVoterRegistry.json";
 import IVoterWhitelister from "./artifacts/contracts/IVoterWhitelister.sol/IVoterWhitelister.json";
+import IVrf from "./artifacts/contracts/IVrf.sol/IVrf.json";
+import IVrfVerifier from "./artifacts/contracts/IVrfVerifier.sol/IVrfVerifier.json";
 import IWNat from "./artifacts/contracts/IWNat.sol/IWNat.json";
 import IWNatDelegationFee from "./artifacts/contracts/IWNatDelegationFee.sol/IWNatDelegationFee.json";
+import IWalletBackupManager from "./artifacts/contracts/IWalletBackupManager.sol/IWalletBackupManager.json";
+import IWalletKeyManager from "./artifacts/contracts/IWalletKeyManager.sol/IWalletKeyManager.json";
+import IWalletManager from "./artifacts/contracts/IWalletManager.sol/IWalletManager.json";
+import IWalletProjectManager from "./artifacts/contracts/IWalletProjectManager.sol/IWalletProjectManager.json";
+import IWalletProjectPause from "./artifacts/contracts/IWalletProjectPause.sol/IWalletProjectPause.json";
 import IWeb2Json from "./artifacts/contracts/IWeb2Json.sol/IWeb2Json.json";
 import IWeb2JsonVerification from "./artifacts/contracts/IWeb2JsonVerification.sol/IWeb2JsonVerification.json";
 import IXRPPayment from "./artifacts/contracts/IXRPPayment.sol/IXRPPayment.json";
@@ -239,6 +278,7 @@ export const interfaceAbis: { [key: string]: any } = {
     FtsoV2Interface: FtsoV2Interface,
     IAddressBinder: IAddressBinder,
     IAddressUpdatable: IAddressUpdatable,
+    IAddressValidator: IAddressValidator,
     IAddressValidity: IAddressValidity,
     IAddressValidityVerification: IAddressValidityVerification,
     IAgentAlwaysAllowedMinters: IAgentAlwaysAllowedMinters,
@@ -272,6 +312,7 @@ export const interfaceAbis: { [key: string]: any } = {
     IDelegationAccount: IDelegationAccount,
     IDiamond: IDiamond,
     IDiamondCut: IDiamondCut,
+    IDiamondGovernance: IDiamondGovernance,
     IDiamondLoupe: IDiamondLoupe,
     IDirectMinting: IDirectMinting,
     IDirectMintingSettings: IDirectMintingSettings,
@@ -282,6 +323,10 @@ export const interfaceAbis: { [key: string]: any } = {
     IEVMTransactionVerification: IEVMTransactionVerification,
     IEntityManager: IEntityManager,
     IExecutorsFacet: IExecutorsFacet,
+    IExtensionGovernance: IExtensionGovernance,
+    IExtensionManager: IExtensionManager,
+    IExternalAddresses: IExternalAddresses,
+    IExternalNetwork: IExternalNetwork,
     IFAsset: IFAsset,
     IFAssetRedeemComposer: IFAssetRedeemComposer,
     IFAssetRedeemerAccount: IFAssetRedeemerAccount,
@@ -304,6 +349,13 @@ export const interfaceAbis: { [key: string]: any } = {
     IFlareGovernance: IFlareGovernance,
     IFlareSystemsCalculator: IFlareSystemsCalculator,
     IFlareSystemsManager: IFlareSystemsManager,
+    IFlareTeeManager: IFlareTeeManager,
+    IFlareTeeManagerAdmin: IFlareTeeManagerAdmin,
+    IFlareTeeManagerMachines: IFlareTeeManagerMachines,
+    IFlareTeeManagerOperations: IFlareTeeManagerOperations,
+    IFlareTeeManagerWalletKeys: IFlareTeeManagerWalletKeys,
+    IFlareTeeManagerWallets: IFlareTeeManagerWallets,
+    IForbiddenAddressList: IForbiddenAddressList,
     IFtso: IFtso,
     IFtsoFeedDecimals: IFtsoFeedDecimals,
     IFtsoFeedIdConverter: IFtsoFeedIdConverter,
@@ -335,6 +387,7 @@ export const interfaceAbis: { [key: string]: any } = {
     IIFlareGovernance: IIFlareGovernance,
     IIFlareSystemsCalculator: IIFlareSystemsCalculator,
     IIFlareSystemsManager: IIFlareSystemsManager,
+    IIForbiddenAddressList: IIForbiddenAddressList,
     IIFtso: IIFtso,
     IIFtsoFeedPublisher: IIFtsoFeedPublisher,
     IIFtsoManager: IIFtsoManager,
@@ -374,15 +427,21 @@ export const interfaceAbis: { [key: string]: any } = {
     IIncreaseManager: IIncreaseManager,
     IInflationGenesis: IInflationGenesis,
     IInstructionFeesFacet: IInstructionFeesFacet,
+    IInstructions: IInstructions,
     IInstructionsFacet: IInstructionsFacet,
     ILoanSubaccount: ILoanSubaccount,
+    IMachineEmergencyPause: IMachineEmergencyPause,
+    IMachineManager: IMachineManager,
+    IMachinePathManager: IMachinePathManager,
     IMasterAccountController: IMasterAccountController,
     IMemoInstructionsFacet: IMemoInstructionsFacet,
     IMintingTagManager: IMintingTagManager,
     IMorpho: IMorpho,
     IMorphoLoanMarketsFacet: IMorphoLoanMarketsFacet,
     IMorphoLoanSubaccountRemote: IMorphoLoanSubaccountRemote,
+    IOperationFees: IOperationFees,
     IOwnableWithTimelock: IOwnableWithTimelock,
+    IOwnerAllowlist: IOwnerAllowlist,
     IPChainStakeMirror: IPChainStakeMirror,
     IPChainStakeMirrorMultiSigVoting: IPChainStakeMirrorMultiSigVoting,
     IPChainStakeMirrorVerifier: IPChainStakeMirrorVerifier,
@@ -397,6 +456,7 @@ export const interfaceAbis: { [key: string]: any } = {
     IPaymentVerification: IPaymentVerification,
     IPersonalAccount: IPersonalAccount,
     IPersonalAccountBase: IPersonalAccountBase,
+    IPersonalAccountProvider: IPersonalAccountProvider,
     IPersonalAccountRemote: IPersonalAccountRemote,
     IPersonalAccountsFacet: IPersonalAccountsFacet,
     IPollingFtso: IPollingFtso,
@@ -419,6 +479,16 @@ export const interfaceAbis: { [key: string]: any } = {
     ISubaccountsFacet: ISubaccountsFacet,
     ISubmission: ISubmission,
     ITeeAvailabilityCheck: ITeeAvailabilityCheck,
+    ITeeCommonErrors: ITeeCommonErrors,
+    ITeeExtensionStateVerifier: ITeeExtensionStateVerifier,
+    ITeePayments: ITeePayments,
+    ITeePaymentsBase: ITeePaymentsBase,
+    ITeePaymentsConfigVerifier: ITeePaymentsConfigVerifier,
+    ITeePaymentsFeeScheduleManager: ITeePaymentsFeeScheduleManager,
+    ITeePaymentsModel: ITeePaymentsModel,
+    ITeePaymentsRegistry: ITeePaymentsRegistry,
+    ITeePaymentsUtxo: ITeePaymentsUtxo,
+    ITeeRewardOffersManager: ITeeRewardOffersManager,
     ITimelockFacet: ITimelockFacet,
     ITypeTemplate: ITypeTemplate,
     ITypeTemplateVerification: ITypeTemplateVerification,
@@ -428,11 +498,19 @@ export const interfaceAbis: { [key: string]: any } = {
     IValidatorRegistry: IValidatorRegistry,
     IValidatorRewardOffersManager: IValidatorRewardOffersManager,
     IVaultsFacet: IVaultsFacet,
+    IVerification: IVerification,
     IVoterPreRegistry: IVoterPreRegistry,
     IVoterRegistry: IVoterRegistry,
     IVoterWhitelister: IVoterWhitelister,
+    IVrf: IVrf,
+    IVrfVerifier: IVrfVerifier,
     IWNat: IWNat,
     IWNatDelegationFee: IWNatDelegationFee,
+    IWalletBackupManager: IWalletBackupManager,
+    IWalletKeyManager: IWalletKeyManager,
+    IWalletManager: IWalletManager,
+    IWalletProjectManager: IWalletProjectManager,
+    IWalletProjectPause: IWalletProjectPause,
     IWeb2Json: IWeb2Json,
     IWeb2JsonVerification: IWeb2JsonVerification,
     IXRPPayment: IXRPPayment,

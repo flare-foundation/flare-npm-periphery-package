@@ -63,6 +63,7 @@ describe("Testing coston ABIs", () => {
         expect(coston.interfaceAbis.IExtensionGovernance).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IExtensionManager).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IExternalAddresses).toEqual(expect.any(Array));
+        expect(coston.interfaceAbis.IExternalNetwork).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFAsset).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFAssetRedeemComposer).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFAssetRedeemerAccount).toEqual(expect.any(Array));
@@ -91,6 +92,7 @@ describe("Testing coston ABIs", () => {
         expect(coston.interfaceAbis.IFlareTeeManagerOperations).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFlareTeeManagerWalletKeys).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFlareTeeManagerWallets).toEqual(expect.any(Array));
+        expect(coston.interfaceAbis.IForbiddenAddressList).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFtso).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFtsoFeedDecimals).toEqual(expect.any(Array));
         expect(coston.interfaceAbis.IFtsoFeedIdConverter).toEqual(expect.any(Array));
@@ -590,6 +592,7 @@ describe("Testing coston ABIs", () => {
         expect(interfaceToAbi("IExtensionGovernance", "coston")).toEqual(coston.interfaceAbis.IExtensionGovernance);
         expect(interfaceToAbi("IExtensionManager", "coston")).toEqual(coston.interfaceAbis.IExtensionManager);
         expect(interfaceToAbi("IExternalAddresses", "coston")).toEqual(coston.interfaceAbis.IExternalAddresses);
+        expect(interfaceToAbi("IExternalNetwork", "coston")).toEqual(coston.interfaceAbis.IExternalNetwork);
         expect(interfaceToAbi("IFAsset", "coston")).toEqual(coston.interfaceAbis.IFAsset);
         expect(interfaceToAbi("IFAssetRedeemComposer", "coston")).toEqual(coston.interfaceAbis.IFAssetRedeemComposer);
         expect(interfaceToAbi("IFAssetRedeemerAccount", "coston")).toEqual(coston.interfaceAbis.IFAssetRedeemerAccount);
@@ -642,6 +645,7 @@ describe("Testing coston ABIs", () => {
         expect(interfaceToAbi("IFlareTeeManagerWallets", "coston")).toEqual(
             coston.interfaceAbis.IFlareTeeManagerWallets
         );
+        expect(interfaceToAbi("IForbiddenAddressList", "coston")).toEqual(coston.interfaceAbis.IForbiddenAddressList);
         expect(interfaceToAbi("IFtso", "coston")).toEqual(coston.interfaceAbis.IFtso);
         expect(interfaceToAbi("IFtsoFeedDecimals", "coston")).toEqual(coston.interfaceAbis.IFtsoFeedDecimals);
         expect(interfaceToAbi("IFtsoFeedIdConverter", "coston")).toEqual(coston.interfaceAbis.IFtsoFeedIdConverter);
@@ -941,6 +945,7 @@ describe("Testing coston ABIs", () => {
         expect(coston.interfaceToAbi("IExtensionGovernance")).toEqual(coston.interfaceAbis.IExtensionGovernance);
         expect(coston.interfaceToAbi("IExtensionManager")).toEqual(coston.interfaceAbis.IExtensionManager);
         expect(coston.interfaceToAbi("IExternalAddresses")).toEqual(coston.interfaceAbis.IExternalAddresses);
+        expect(coston.interfaceToAbi("IExternalNetwork")).toEqual(coston.interfaceAbis.IExternalNetwork);
         expect(coston.interfaceToAbi("IFAsset")).toEqual(coston.interfaceAbis.IFAsset);
         expect(coston.interfaceToAbi("IFAssetRedeemComposer")).toEqual(coston.interfaceAbis.IFAssetRedeemComposer);
         expect(coston.interfaceToAbi("IFAssetRedeemerAccount")).toEqual(coston.interfaceAbis.IFAssetRedeemerAccount);
@@ -989,6 +994,7 @@ describe("Testing coston ABIs", () => {
             coston.interfaceAbis.IFlareTeeManagerWalletKeys
         );
         expect(coston.interfaceToAbi("IFlareTeeManagerWallets")).toEqual(coston.interfaceAbis.IFlareTeeManagerWallets);
+        expect(coston.interfaceToAbi("IForbiddenAddressList")).toEqual(coston.interfaceAbis.IForbiddenAddressList);
         expect(coston.interfaceToAbi("IFtso")).toEqual(coston.interfaceAbis.IFtso);
         expect(coston.interfaceToAbi("IFtsoFeedDecimals")).toEqual(coston.interfaceAbis.IFtsoFeedDecimals);
         expect(coston.interfaceToAbi("IFtsoFeedIdConverter")).toEqual(coston.interfaceAbis.IFtsoFeedIdConverter);

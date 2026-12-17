@@ -63,6 +63,7 @@ describe("Testing songbird ABIs", () => {
         expect(songbird.interfaceAbis.IExtensionGovernance).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IExtensionManager).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IExternalAddresses).toEqual(expect.any(Array));
+        expect(songbird.interfaceAbis.IExternalNetwork).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFAsset).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFAssetRedeemComposer).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFAssetRedeemerAccount).toEqual(expect.any(Array));
@@ -91,6 +92,7 @@ describe("Testing songbird ABIs", () => {
         expect(songbird.interfaceAbis.IFlareTeeManagerOperations).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFlareTeeManagerWalletKeys).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFlareTeeManagerWallets).toEqual(expect.any(Array));
+        expect(songbird.interfaceAbis.IForbiddenAddressList).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFtso).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFtsoFeedDecimals).toEqual(expect.any(Array));
         expect(songbird.interfaceAbis.IFtsoFeedIdConverter).toEqual(expect.any(Array));
@@ -602,6 +604,7 @@ describe("Testing songbird ABIs", () => {
         expect(interfaceToAbi("IExtensionGovernance", "songbird")).toEqual(songbird.interfaceAbis.IExtensionGovernance);
         expect(interfaceToAbi("IExtensionManager", "songbird")).toEqual(songbird.interfaceAbis.IExtensionManager);
         expect(interfaceToAbi("IExternalAddresses", "songbird")).toEqual(songbird.interfaceAbis.IExternalAddresses);
+        expect(interfaceToAbi("IExternalNetwork", "songbird")).toEqual(songbird.interfaceAbis.IExternalNetwork);
         expect(interfaceToAbi("IFAsset", "songbird")).toEqual(songbird.interfaceAbis.IFAsset);
         expect(interfaceToAbi("IFAssetRedeemComposer", "songbird")).toEqual(
             songbird.interfaceAbis.IFAssetRedeemComposer
@@ -661,6 +664,9 @@ describe("Testing songbird ABIs", () => {
         );
         expect(interfaceToAbi("IFlareTeeManagerWallets", "songbird")).toEqual(
             songbird.interfaceAbis.IFlareTeeManagerWallets
+        );
+        expect(interfaceToAbi("IForbiddenAddressList", "songbird")).toEqual(
+            songbird.interfaceAbis.IForbiddenAddressList
         );
         expect(interfaceToAbi("IFtso", "songbird")).toEqual(songbird.interfaceAbis.IFtso);
         expect(interfaceToAbi("IFtsoFeedDecimals", "songbird")).toEqual(songbird.interfaceAbis.IFtsoFeedDecimals);
@@ -997,6 +1003,7 @@ describe("Testing songbird ABIs", () => {
         expect(songbird.interfaceToAbi("IExtensionGovernance")).toEqual(songbird.interfaceAbis.IExtensionGovernance);
         expect(songbird.interfaceToAbi("IExtensionManager")).toEqual(songbird.interfaceAbis.IExtensionManager);
         expect(songbird.interfaceToAbi("IExternalAddresses")).toEqual(songbird.interfaceAbis.IExternalAddresses);
+        expect(songbird.interfaceToAbi("IExternalNetwork")).toEqual(songbird.interfaceAbis.IExternalNetwork);
         expect(songbird.interfaceToAbi("IFAsset")).toEqual(songbird.interfaceAbis.IFAsset);
         expect(songbird.interfaceToAbi("IFAssetRedeemComposer")).toEqual(songbird.interfaceAbis.IFAssetRedeemComposer);
         expect(songbird.interfaceToAbi("IFAssetRedeemerAccount")).toEqual(
@@ -1053,6 +1060,7 @@ describe("Testing songbird ABIs", () => {
         expect(songbird.interfaceToAbi("IFlareTeeManagerWallets")).toEqual(
             songbird.interfaceAbis.IFlareTeeManagerWallets
         );
+        expect(songbird.interfaceToAbi("IForbiddenAddressList")).toEqual(songbird.interfaceAbis.IForbiddenAddressList);
         expect(songbird.interfaceToAbi("IFtso")).toEqual(songbird.interfaceAbis.IFtso);
         expect(songbird.interfaceToAbi("IFtsoFeedDecimals")).toEqual(songbird.interfaceAbis.IFtsoFeedDecimals);
         expect(songbird.interfaceToAbi("IFtsoFeedIdConverter")).toEqual(songbird.interfaceAbis.IFtsoFeedIdConverter);
