@@ -167,6 +167,19 @@
   },
   {
     "inputs": [],
+    "name": "getForbiddenAddressList",
+    "outputs": [
+      {
+        "internalType": "contract IForbiddenAddressList",
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
     "name": "getMintingTagManager",
     "outputs": [
       {
@@ -288,6 +301,19 @@
       }
     ],
     "name": "setDirectMintingOthersCanExecuteAfterSeconds",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "contract IForbiddenAddressList",
+        "name": "_forbiddenAddressList",
+        "type": "address"
+      }
+    ],
+    "name": "setForbiddenAddressList",
     "outputs": [],
     "stateMutability": "nonpayable",
     "type": "function"

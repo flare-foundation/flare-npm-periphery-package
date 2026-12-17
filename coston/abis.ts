@@ -56,6 +56,7 @@ import IExecutorsFacet from "./artifacts/contracts/IExecutorsFacet.sol/IExecutor
 import IExtensionGovernance from "./artifacts/contracts/IExtensionGovernance.sol/IExtensionGovernance.json";
 import IExtensionManager from "./artifacts/contracts/IExtensionManager.sol/IExtensionManager.json";
 import IExternalAddresses from "./artifacts/contracts/IExternalAddresses.sol/IExternalAddresses.json";
+import IExternalNetwork from "./artifacts/contracts/IExternalNetwork.sol/IExternalNetwork.json";
 import IFAsset from "./artifacts/contracts/IFAsset.sol/IFAsset.json";
 import IFAssetRedeemComposer from "./artifacts/contracts/IFAssetRedeemComposer.sol/IFAssetRedeemComposer.json";
 import IFAssetRedeemerAccount from "./artifacts/contracts/IFAssetRedeemerAccount.sol/IFAssetRedeemerAccount.json";
@@ -84,6 +85,7 @@ import IFlareTeeManagerMachines from "./artifacts/contracts/IFlareTeeManagerMach
 import IFlareTeeManagerOperations from "./artifacts/contracts/IFlareTeeManagerOperations.sol/IFlareTeeManagerOperations.json";
 import IFlareTeeManagerWalletKeys from "./artifacts/contracts/IFlareTeeManagerWalletKeys.sol/IFlareTeeManagerWalletKeys.json";
 import IFlareTeeManagerWallets from "./artifacts/contracts/IFlareTeeManagerWallets.sol/IFlareTeeManagerWallets.json";
+import IForbiddenAddressList from "./artifacts/contracts/IForbiddenAddressList.sol/IForbiddenAddressList.json";
 import IFtso from "./artifacts/contracts/IFtso.sol/IFtso.json";
 import IFtsoFeedDecimals from "./artifacts/contracts/IFtsoFeedDecimals.sol/IFtsoFeedDecimals.json";
 import IFtsoFeedIdConverter from "./artifacts/contracts/IFtsoFeedIdConverter.sol/IFtsoFeedIdConverter.json";
@@ -308,6 +310,7 @@ export const interfaceAbis: { [key: string]: any } = {
     IExtensionGovernance: IExtensionGovernance,
     IExtensionManager: IExtensionManager,
     IExternalAddresses: IExternalAddresses,
+    IExternalNetwork: IExternalNetwork,
     IFAsset: IFAsset,
     IFAssetRedeemComposer: IFAssetRedeemComposer,
     IFAssetRedeemerAccount: IFAssetRedeemerAccount,
@@ -336,6 +339,7 @@ export const interfaceAbis: { [key: string]: any } = {
     IFlareTeeManagerOperations: IFlareTeeManagerOperations,
     IFlareTeeManagerWalletKeys: IFlareTeeManagerWalletKeys,
     IFlareTeeManagerWallets: IFlareTeeManagerWallets,
+    IForbiddenAddressList: IForbiddenAddressList,
     IFtso: IFtso,
     IFtsoFeedDecimals: IFtsoFeedDecimals,
     IFtsoFeedIdConverter: IFtsoFeedIdConverter,
